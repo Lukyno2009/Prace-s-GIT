@@ -801,4 +801,4 @@ Důležité volby:
 | `git merge <větev>` | Sloučí zadanou větev do aktuální větve. |
 | `git merge <větev> -m "zpráva"` | Sloučí větev a nastaví zprávu merge commitu. |
 | `git rebase <větev>` | Přehraje commity aktuální větve na vrchol zadané větve a vytvoří lineární historii. |
-| `git merge --abort` | Zruší probíhající sloučení, např. při merge conflict. |
+| `git merge --abort` | Zruší probíhající sloučení, např. při merge conflict. 
